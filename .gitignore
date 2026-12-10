@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+venv/
+.venv/
+
+# 测试产物
+report/
+logs/
+*.log
+allure-report/
+allure_report/
+
+# 本地配置与临时文件
+.env
+extract.local.yaml
+
+# 编辑器
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
